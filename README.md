@@ -66,6 +66,6 @@ Explore the [public repositories](https://github.com/rtk-core?tab=repositories) 
 
 **Built with precision. Designed for impact.**
 
-© 2026 RTK Core — Eng. Rayan T. Khazaal. rayankhazaal.site
+© 2026 RTK Core — Eng. Rayan T. Khazaal. [public website](https://rayankhazaal.site)
 
 </div>
