@@ -1,51 +1,71 @@
 <div align="center">
 
-![RTK Core — Engineering beyond boundaries](assets/profile-banner.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/v2/banner-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/v2/banner-light.png">
+  <img src="assets/v2/banner-dark.png" alt="RTK Core — Engineering beyond boundaries" width="100%">
+</picture>
 
-# RTK Core
+[![Engineering](assets/v2/architecture.svg)](#01--engineering-divisions) [![Intelligence](assets/v2/intelligence.svg)](#01--engineering-divisions)
+[![Automation](assets/v2/automation.svg)](#01--engineering-divisions) [![Open source](assets/v2/open-source.svg)](#01--engineering-divisions)
 
-**Architect. Automate. Innovate.**
+[Repositories](https://github.com/rtk-core?tab=repositories) · [Activity](https://github.com/rtk-core) · [Stars](https://github.com/rtk-core?tab=stars)
 
-Software architecture · AI · Automation · Intelligent systems · Open source
-
-[Repositories](https://github.com/rtk-core?tab=repositories) · [Activity](https://github.com/rtk-core?tab=overview) · [Stars](https://github.com/rtk-core?tab=stars)
+![Engineering signal](assets/v2/signal.svg)
 
 </div>
 
----
+## 01 / Engineering divisions
 
-## Engineering focus
-
-| Domain | Focus |
+| Domain | Engineering focus |
 | :--- | :--- |
-| Software architecture | Modular, maintainable systems and clear interfaces |
-| Intelligent systems | Practical AI integration and human oversight |
-| Automation | Repeatable workflows and reliable developer tooling |
-| Digital products | Accessible, purposeful user experiences |
-| Open source | Useful tools, clear documentation and responsible collaboration |
+| **Core systems** | Modular architecture, reliable interfaces and maintainability |
+| **Intelligence** | Practical AI integration and human oversight |
+| **Automation** | Repeatable workflows and developer tooling |
+| **Digital products** | Accessible, purposeful experiences |
+| **Open source** | Useful tools, documentation and responsible collaboration |
 
-## Technology interests
+## 02 / Technology ecosystem
 
-`Python` · `TypeScript` · `JavaScript` · `Flutter` · `Dart` · `React` · `Git` · `Docker`
+Technology interests and engineering focus:
 
-## Engineering principles
+![Technology interests: Python, TypeScript, JavaScript, Flutter, Dart, React, Git, Docker](https://skillicons.dev/icons?i=python,ts,js,flutter,dart,react,git,docker&perline=8)
 
-- Design for clarity, reliability and maintainability.
-- Protect privacy and security by default.
-- Prefer measurable improvements over unnecessary complexity.
-- Document interfaces, limitations and decisions.
-- Respect software licenses and contributor rights.
+## 03 / Engineering activity
 
-## Explore RTK Core
+<div align="center">
 
-Browse the [public repository catalog](https://github.com/rtk-core?tab=repositories) for available projects and their individual documentation, releases and contribution policies.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=rtk-core&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true">
+  <img src="https://github-readme-stats.vercel.app/api?username=rtk-core&amp;show_icons=true&amp;theme=default&amp;hide_border=true" alt="GitHub account statistics" width="48%">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=rtk-core&amp;theme=github-dark-blue&amp;hide_border=true">
+  <img src="https://streak-stats.demolab.com?user=rtk-core&amp;theme=default&amp;hide_border=true" alt="GitHub contribution streak" width="48%">
+</picture>
+
+[View actual GitHub activity and achievements](https://github.com/rtk-core)
+
+</div>
+
+## 04 / Engineering principles
+
+**Clarity. Reliability. Privacy. Accessibility.**
+
+Build maintainable systems, document decisions, respect licenses and measure improvements rather than complexity.
+
+## 05 / Project catalog
+
+Explore the [public repositories](https://github.com/rtk-core?tab=repositories) for actual projects, releases and contribution policies.
 
 ---
 
 <div align="center">
 
+<img src="assets/v2/official-logo.png" width="110" alt="Official RTK Core logo">
+
 **Built with precision. Designed for impact.**
 
-[RTK Core on GitHub](https://github.com/rtk-core)
+© 2026 RTK Core — Eng. Rayan T. Khazaal
 
 </div>
